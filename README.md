@@ -144,7 +144,7 @@ dotnet run --project MagicVilla_Web
 
 Log in with the account you registered. The villa create, update and delete screens only appear for the admin role.
 
-## Screenshots
+<!-- ## Screenshots -->
 
 <!-- TODO: add screenshot of the Swagger page with v1 and v2 -->
 <!-- TODO: add screenshot of the villa list page -->
